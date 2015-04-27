@@ -32,15 +32,13 @@ Welcome to the diagram wiki!
 
 
 ```json
-{
-	"times": [
-		{
-			"departure_at": "(日時)",
-			"arrival_at": "(日時)",
-			"note": "忍ヶ丘経由"
-		}
-	]
-}
+[
+	{
+		"departure_at": "(日時)",
+		"arrival_at": "(日時)",
+		"note": "忍ヶ丘経由"
+	}
+]
 ```
 
 * 日時のフォーマットは？
