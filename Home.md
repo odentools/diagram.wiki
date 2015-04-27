@@ -5,6 +5,9 @@ Welcome to the diagram wiki!
 
 ## 路線リストAPI
 
+### リクエスト パラメータ
+無し
+
 ### レスポンス
 
 ```json
@@ -20,13 +23,23 @@ Welcome to the diagram wiki!
 
 ## 時刻表API
 
+### リクエスト パラメータ
+* id = 路線ID
+* date = 日付 (任意...未指定ならば当日の日付)
+
 ### レスポンス
+
+
 
 ```json
 {
-	"departure_at": "(日時)",
-	"arrival_at": "(日時)",
-	"note": "忍ヶ丘経由"
+	"times": [
+		{
+			"departure_at": "(日時)",
+			"arrival_at": "(日時)",
+			"note": "忍ヶ丘経由"
+		}
+	]
 }
 ```
 
