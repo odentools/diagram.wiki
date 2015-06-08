@@ -41,10 +41,6 @@
             "arrivalLocationLat": null,
             "arrivalLocationLng": null
         }
-    ],
-    "status": {
-        "message": "Success: OK",
-        "code": 200
-    }
+    ]
 }
 ```
