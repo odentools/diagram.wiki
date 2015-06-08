@@ -10,5 +10,10 @@
 ### テスト環境のインストール
     $ npm install
 
-## テストの実行
+### テストの実行
     $ npm test
+
+## Travis-CI でのテスト
+本プロジェクトのリポジトリは Travis-CI によるCIが導入されています。
+リポジトリへのプッシュ または Pull Requestにより自動テストが実行されます。
+(定義ファイル: [.travis.yml](https://github.com/odentools/diagram/blob/master/.travis.yml))
