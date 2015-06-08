@@ -1,6 +1,6 @@
 # OECU バス時刻表WebAPI について
 
-* [WebAPIドキュメント](WebAPIDocument)
+* [WebAPIドキュメント/v2](WebAPIDocumentV2)
 
 # プロジェクト内 開発者ドキュメント
 
