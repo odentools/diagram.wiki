@@ -1,7 +1,7 @@
 # 一般開発者様向け
-OECU バス時刻表WebAPIをご利用いただくにあたって参考となるドキュメントを公開しております。
+OECU バス時刻表WebAPIをご利用いただくためのドキュメントを公開しております。
 
-* [WebAPIドキュメント/v2](WebAPIDocumentV2)
+* [WebAPIドキュメント/v2](Public-WebAPIDocsV2)
 
 # プロジェクト内開発者向け
 * [自動テスト](Dev-Testing)
