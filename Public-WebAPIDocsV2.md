@@ -60,7 +60,7 @@
 * date:　日付 (任意) - 指定した日付の時刻表を取得できます。
 
 #### リクエスト サンプル
-    http://bus.oden.oecu.jp/api/2/routes/1/timetable
+    http://bus.oden.oecu.jp/api/2/routes/1/timetable?date=2015-06-08
 
 #### レスポンス サンプル
 
