@@ -1,7 +1,7 @@
 # 自動テスト
 
 ## ローカルでのテスト
-本ページではOS環境として GNU/Linux 3.19 (Arch Linux 3.19) を想定しております。
+本ページではOS環境として GNU/Linux (Arch Linux 3.19) を想定しております。
 
 ### 必須環境
 * Node.js v1.10 or later
