@@ -17,5 +17,5 @@
 本プロジェクトのリポジトリは Travis-CI によるCIが導入されています。
 (定義ファイル: [.travis.yml](https://github.com/odentools/diagram/blob/master/.travis.yml))
 
-リポジトリへのプッシュ または Pull Requestによって、自動テストが実行され、
+リポジトリへのプッシュ または Pull Requestによって自動テストが実行され、
 テスト結果が https://travis-ci.org/odentools/diagram で公開されます。
